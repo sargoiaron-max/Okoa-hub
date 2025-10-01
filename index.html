@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Choose the best Loan Options that suits your needs</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f7fa;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    header {
+      background: #004080;
+      color: #fff;
+      text-align: center;
+      padding: 30px 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+    header p {
+      margin-top: 8px;
+      font-size: 16px;
+    }
+    .loan-options {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      max-width: 500px;
+      margin: 40px auto;
+      gap: 15px;
+    }
+    .loan-btn {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #fff;
+      border: 2px solid #004080;
+      color: #004080;
+      padding: 15px 20px;
+      border-radius: 8px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    .loan-btn:hover {
+      background: #004080;
+      color: #fff;
+    }
+    .arrow {
+      font-weight: bold;
+      font-size: 20px;
+    }
+    /* Fullscreen loading overlay */
+    .loading-overlay {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.5); /* darker transparent cover */
+      display: none;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      z-index: 9999;
+    }
+    .spinner {
+      border: 5px solid #f3f3f3;
+      border-top: 5px solid #004080;
+      border-radius: 50%;
+      width: 50px;
+      height: 50px;
+      animation: spin 1s linear infinite;
+      margin-bottom: 15px;
+    }
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    .loading-text {
+      font-size: 18px;
+      color: #fff;
+    }
+    footer {
+      background: #eee;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Choose Your Loan Type</h1>
+    <p>Select an option below to continue</p>
+  </header>
+
+  <section class="loan-options">
+    <button class="loan-btn" onclick="goToMainSite()">Personal Loans <span class="arrow">&gt;</span></button>
+    <button class="loan-btn" onclick="goToMainSite()">Education Loans <span class="arrow">&gt;</span></button>
+    <button class="loan-btn" onclick="goToMainSite()">Home Loans <span class="arrow">&gt;</span></button>
+    <button class="loan-btn" onclick="goToMainSite()">Vehicle Loans <span class="arrow">&gt;</span></button>
+    <button class="loan-btn" onclick="goToMainSite()">Business Loans <span class="arrow">&gt;</span></button>
+    <button class="loan-btn" onclick="goToMainSite()">Agricultural Loans <span class="arrow">&gt;</span></button>
+  </section>
+
+  <!-- Fullscreen loading overlay -->
+  <div class="loading-overlay" id="loadingOverlay">
+    <div class="spinner"></div>
+    <div class="loading-text">Redirecting you securely…</div>
+  </div>
+
+  <footer>
+    &copy; 2025 All Rights Reserved.
+  </footer>
+
+  <script>
+    function goToMainSite() {
+      // Show overlay
+      document.getElementById("loadingOverlay").style.display = "flex";
+
+      // Delay before redirect
+      setTimeout(() => {
+        window.location.href = "https://swiftloanfinance.onrender.com";
+      }, 2000); // 2-second delay
+    }
+  </script>
+
+</body>
+</html>
